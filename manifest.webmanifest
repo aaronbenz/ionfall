@@ -1,7 +1,7 @@
 {
   "name": "IONFALL · Monster Truck Mayhem",
   "short_name": "IONFALL",
-  "description": "Crush cars, flip monster trucks and race the Orbital Cup.",
+  "description": "Race monster trucks on open dirt tracks, try stadium stunts and race the Orbital Cup.",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
